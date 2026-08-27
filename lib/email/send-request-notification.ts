@@ -5,7 +5,7 @@ const resend = new Resend(process.env.RESEND_API_KEY);
 
 export async function sendRequestNotification(
   requestId: string,
-  data: RequestInterpreterFormData
+  data: any
 ): Promise<void> {
   const formattedDate = new Date(data.dateNeeded).toLocaleDateString('en-US', {
     weekday: 'long',

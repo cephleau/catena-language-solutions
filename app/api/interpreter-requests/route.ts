@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { requestInterpreterSchema } from '@/lib/schemas/request-interpreter';
+import { requestInterpreterSchema, RequestInterpreterFormType } from '@/lib/schemas/request-interpreter';
 import { createInterpreterRequest } from '@/lib/db/interpreter-requests';
 import { sendRequestNotification } from '@/lib/email/send-request-notification';
 
@@ -8,7 +8,7 @@ export async function POST(request: NextRequest) {
     const body = await request.json();
 
     // Validate request body
-    const validatedData = requestInterpreterSchema.parse(body);
+    const validatedData = requestInterpreterSchema.parse(body) as RequestInterpreterFormType;
 
     // Create database record
     const { id, requestId } = await createInterpreterRequest(validatedData);

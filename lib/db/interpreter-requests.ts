@@ -23,7 +23,7 @@ async function generateRequestId(): Promise<string> {
  * Insert a new interpreter request into the database
  */
 export async function createInterpreterRequest(
-  data: RequestInterpreterFormData
+  data: any
 ): Promise<{ id: string; requestId: string }> {
   const requestId = await generateRequestId();
 
