@@ -79,3 +79,4 @@ ENV/
 .AppleDB
 *.localized
 .vercel
+.worktrees/
