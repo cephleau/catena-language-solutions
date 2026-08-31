@@ -5,7 +5,7 @@
  */
 
 interface CatenaLogoSymbolProps {
-  size?: 'sm' | 'md' | 'lg';
+  size?: 'sm' | 'md' | 'lg' | 'xl' | '2xl';
   opacity?: number;
   className?: string;
 }
@@ -14,6 +14,8 @@ const sizeMap = {
   sm: 'w-12 h-12',
   md: 'w-16 h-16',
   lg: 'w-24 h-24',
+  xl: 'w-32 h-32',
+  '2xl': 'w-48 h-48',
 };
 
 export function CatenaLogoSymbol({

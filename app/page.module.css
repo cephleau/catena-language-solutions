@@ -1,0 +1,92 @@
+.challenge {
+  display: grid;
+  grid-template-columns: 1fr 0.92fr;
+  gap: 64px;
+  padding: 104px 64px;
+  align-items: center;
+}
+
+.challengeContent {
+  display: contents;
+}
+
+.challengeText {
+  max-width: 500px;
+}
+
+.sectionLabel {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  color: #2E9E8E;
+  margin-bottom: 16px;
+}
+
+.sectionHeading {
+  font-family: 'Source Serif 4', Georgia, serif;
+  font-size: 33px;
+  line-height: 1.22;
+  color: #122C4D;
+  font-weight: 700;
+  max-width: 420px;
+  margin: 0;
+}
+
+.sectionBody {
+  margin-top: 20px;
+  font-size: 15.5px;
+  line-height: 1.7;
+  color: #5B6472;
+  max-width: 460px;
+}
+
+.painPoints {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 30px;
+}
+
+.painPoint {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 14.5px;
+  font-weight: 600;
+  color: #33404F;
+}
+
+.painPointIcon {
+  width: 36px;
+  height: 36px;
+  min-width: 36px;
+  border-radius: 10px;
+  background: #FBEAE7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.challengeImage {
+  position: relative;
+  height: 380px;
+  border-radius: 22px;
+  overflow: hidden;
+  border: 1px solid #E8EBF1;
+}
+
+.challengeImg {
+  object-fit: cover;
+}
+
+@media (max-width: 768px) {
+  .challenge {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    padding: 80px 32px;
+  }
+
+  .challengeImage {
+    height: 250px;
+  }
+}

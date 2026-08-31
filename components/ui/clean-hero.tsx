@@ -37,8 +37,8 @@ export function CleanHero({
             transition={{ duration: 0.5 }}
             className="flex items-center gap-3"
           >
-            <CatenaLogoSymbol size="sm" />
-            <span className="text-sm font-semibold text-gray-900 tracking-wider hidden sm:inline">
+            <CatenaLogoSymbol size="2xl" />
+            <span className="text-lg font-semibold text-gray-900 tracking-wider hidden sm:inline">
               CATENA
             </span>
           </motion.div>
