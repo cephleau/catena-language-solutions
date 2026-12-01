@@ -25,7 +25,7 @@ export default function Home() {
         subheadline="Connect with certified Spanish medical interpreters in minutes. HIPAA compliant, professional, and available 24/7 for healthcare providers."
         primaryCTA={{
           label: 'Request an Interpreter',
-          href: '#request',
+          href: '/request',
         }}
         secondaryCTA={{
           label: 'Join as Interpreter',
